@@ -1,0 +1,25 @@
+程序组件	Genymobile/scrcpy	5.1	Apache-2.0	调用官方 Windows 客户端与配套服务端，负责实时投屏和键鼠控制。FL 设置窗口标题和独立图标。	https://github.com/Genymobile/scrcpy/tree/v5.1	cast/LICENSE.txt
+程序组件	AOSP / platform/packages/modules/adb	37.0.3	见 SDK NOTICE	调用 Google Platform-Tools 中的 adb.exe，读取设备、截图、传输文件及安装 APK。	https://android.googlesource.com/platform/packages/modules/adb/	android/NOTICE.txt
+程序组件	AOSP / platform/system/core/fastboot	37.0.3	见 SDK NOTICE	调用 Google Platform-Tools 中的 fastboot.exe，查询引导模式并执行确认过的分区操作。	https://android.googlesource.com/platform/system/core/+/refs/heads/main/fastboot/	android/NOTICE.txt
+程序组件	dotnet/wpf	8.0.34	MIT	Windows 桌面界面、布局、矢量图标和交互。随应用提供 Windows Desktop 运行时。	https://github.com/dotnet/wpf/tree/v8.0.34	licenses/wpf.txt
+程序组件	dotnet/runtime	8.0.34	MIT	提供 .NET 运行环境、进程管理、压缩包读取和 SHA-256 计算。	https://github.com/dotnet/runtime/tree/v8.0.34	licenses/dotnet.txt
+投屏依赖	libsdl-org/SDL	3.4.22	zlib	随 scrcpy 提供的 SDL3 窗口与输入库。	https://github.com/libsdl-org/SDL/tree/release-3.4.22	licenses/SDL.txt
+投屏依赖	FFmpeg/FFmpeg	libavcodec 63.24.100	LGPL-2.1+	随 scrcpy 提供音视频处理、解码和重采样动态库。	https://github.com/FFmpeg/FFmpeg	licenses/ffmpeg.txt
+投屏依赖	libusb/libusb	1.0.30	LGPL-2.1+	随 scrcpy 提供的 USB 通信库。	https://github.com/libusb/libusb/tree/v1.0.30	licenses/libusb.txt
+投屏依赖	videolan/dav1d	随 FFmpeg 分发	BSD-2-Clause	FFmpeg 构建中启用的 AV1 解码器。	https://code.videolan.org/videolan/dav1d	licenses/dav1d.txt
+投屏依赖	madler/zlib	随 FFmpeg 分发	zlib	FFmpeg 构建中启用的压缩库。	https://github.com/madler/zlib	licenses/zlib.txt
+参考资料	topjohnwu/Magisk	安装文档	GPL-3.0	参考在目标手机上修补镜像的流程及输出命名。未集成 Magisk 源码或 APK。	https://topjohnwu.github.io/Magisk/install.html	-
+参考资料	topjohnwu/Magisk	开发指南	GPL-3.0	按公开格式解析 module.prop，展示模块声明。不会执行压缩包内脚本。	https://topjohnwu.github.io/Magisk/guides.html	-
+参考资料	AOSP / Android Boot Image	镜像头规范	文档	参考启动镜像头版本、内核和 ramdisk 字段，独立实现 C# 镜像解析。	https://source.android.com/docs/core/architecture/bootloader/boot-image-header	-
+参考资料	AOSP / OTA Tools	升级包规范	文档	参考 OTA 包元数据中的设备代号和前置版本字段。	https://source.android.com/docs/core/ota/tools	-
+参考资料	tiann/KernelSU	安装文档	GPL-3.0	参考 GKI 兼容条件，用于 5.4 内核提示。未集成驱动、修补代码或管理器。	https://kernelsu.org/zh_CN/guide/installation.html	-
+参考资料	Android SDK Platform-Tools	官方分发	SDK 条款	ADB 与 Fastboot 的二进制来源。组件版本对应 SDK 发布版本，不代表 AOSP 源码标签。	https://developer.android.com/tools/releases/platform-tools	android/NOTICE.txt
+参考资料	莫离然然搞机工具箱	4.7.5	功能调研	曾查看本地更新日志、目录、脚本及功能。旧版借用过其目录内的投屏程序，本版不调用该目录，也未移植其代码或图标。	-	-
+参考资料	Android / PackageManager	应用信息接口	文档	FL 自编 PhoneApps.java 通过手机系统读取第三方图标、应用名称和系统包类型。图标只在内存中展示。	https://developer.android.com/reference/android/content/pm/PackageManager	-
+参考资料	vivo / iQOO 11	V2243A	产品参数	核对第二代骁龙 8 及处理器主频。	https://www.vivo.com.cn/vivo/param/iqoo11	-
+参考资料	Qualcomm / Snapdragon	平台型号	产品资料	参考处理器平台名称与 SM 编号的对应关系。	https://docs.qualcomm.com/nav/home/QNN_general_overview.html?product=924033590759186372	-
+参考资料	Android / ApplicationInfo	系统应用标签	文档	读取系统包名称、应用类型及可用的开发者说明。离线说明由 FL 整理，标为待确认的内容为推测。	https://developer.android.com/reference/android/content/pm/ApplicationInfo	-
+参考资料	AOSP / 运行时资源叠加	资源适配	文档	参考 Android 资源叠加包的用途，说明其对设备配置和界面资源的影响。	https://source.android.com/docs/core/runtime/rros?hl=zh-cn	-
+参考资料	AOSP / 引导加载程序	操作风险	文档	核对解锁引导加载程序与清除数据的风险提示。	https://source.android.com/docs/core/architecture/bootloader/locking_unlocking?hl=zh-cn	-
+参考资料	中华人民共和国民法典	格式条款和责任边界	公开法律文本	参考第 496、497、506 条的提示说明义务和免责条款限制。	https://tjca.miit.gov.cn/zwgk/zcwj/flfg/art/2020/art_20cf1a2e1b854924b5caa744c8045d1f.html1	-
+参考资料	中华人民共和国个人信息保护法	隐私说明	公开法律文本	参考信息处理告知和撤回同意相关规定。	https://www.gov.cn/xinwen/2021-08/20/content_5632486.htm	-

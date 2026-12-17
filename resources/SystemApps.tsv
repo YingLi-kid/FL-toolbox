@@ -1,0 +1,465 @@
+android	Android 系统	提供应用运行、窗口显示、权限和设备管理等基础功能。
+android.ext.services	Android 共享服务	向系统和应用提供可单独更新的通用服务，例如文本识别与选择。
+android.overlay.common	系统资源适配	为这款手机调整 Android 的默认配置、文字或界面资源。
+android.overlay.target	系统资源适配	为这款手机调整 Android 的默认配置、文字或界面资源。
+android.overlay.vivoresrro	系统资源适配	为这款手机调整 Android 的默认配置、文字或界面资源。
+android.overlay.vrro	系统资源适配	为这款手机调整 Android 的默认配置、文字或界面资源。
+android.qvaoverlay.common	系统资源适配	为这款手机调整 Android 的默认配置、文字或界面资源。
+com.amap.android.location	高德网络定位	利用附近的 Wi-Fi 和基站信息辅助判断位置。
+com.android.adservices.api	广告隐私设置	提供 Android 广告相关接口和隐私控制，例如广告主题设置。
+com.android.angle	ANGLE 图形转换	将应用的 OpenGL ES 绘图指令转换为设备支持的图形指令。
+com.android.apps.tag	NFC 标签查看器	读取并展示感应到的 NFC 标签内容。
+com.android.appsearch.apk	应用内搜索索引	为支持的应用建立本地索引，方便查找应用内的数据。
+com.android.backupconfirm	备份确认	在通过电脑发起特定备份或恢复操作时显示确认界面。
+com.android.bbk.lockscreen3	一键锁屏	点按快捷方式即可关闭屏幕并锁定手机。
+com.android.bbkcalculator	计算器	进行日常算术和科学计算。
+com.android.BBKClock	闹钟与时钟	管理闹钟、世界时钟、秒表和倒计时。
+com.android.BBKCrontab	定时任务	按设定的时间自动执行任务，例如定时开关机。
+com.android.bbklog	日志采集	收集故障诊断所需的系统运行记录。
+com.android.bbkmusic	音乐	播放歌曲并管理本地音乐和播放列表。
+com.android.bbksoundrecorder	录音机	用麦克风录制、保存和回放声音。
+com.android.bips	内置打印服务	查找兼容的网络打印机并把文档发给打印机。
+com.android.bluetooth	蓝牙	管理蓝牙设备的搜索、配对、连接及音频传输。
+com.android.bluetoothmidiservice	蓝牙乐器连接	让音乐应用接收蓝牙键盘等 MIDI 乐器的演奏指令。
+com.android.browser	浏览器插件	为系统浏览器提供扩展功能，具体功能随系统版本变化。
+com.android.calllogbackup	通话记录备份	在备份和恢复手机数据时处理通话历史。
+com.android.camera	相机	提供拍照、录像和拍摄参数设置。
+com.android.cameraextensions	相机扩展	让兼容应用调用手机厂商提供的夜景、人像等拍摄效果。
+com.android.captiveportallogin	公共 Wi-Fi 登录	连接需要网页验证的无线网络时，弹出登录或同意条款页面。
+com.android.carrierconfig	运营商配置	根据 SIM 卡和运营商加载通话、短信与移动网络参数。
+com.android.carrierconfig.overlay.common	运营商配置适配	为本机调整运营商配置的默认值。
+com.android.carrierdefaultapp	运营商通知	显示运营商提供的网络状态和业务提醒。
+com.android.cellbroadcastreceiver	无线紧急警报	展示通过蜂窝网络收到的灾害或公共安全警报。
+com.android.cellbroadcastreceiver.overlay.common	紧急警报配置	调整无线紧急警报的界面和地区默认配置。
+com.android.cellbroadcastservice	小区广播服务	接收并解析基站面向所在区域发送的广播消息。
+com.android.certinstaller	证书安装	为 Wi-Fi、VPN 等连接导入数字证书。
+com.android.companiondevicemanager	配套设备管理	帮助手表、耳机等设备与对应的手机应用完成配对和关联。
+com.android.compos.payload	隔离编译环境	在隔离的虚拟环境中执行 Android 系统编译任务。
+com.android.connectivity.resources	网络连接资源	为网络连接功能提供界面文字、图标和默认设置。
+com.android.contacts	电话与联系人	查找联系人、拨号、查看通话记录和编辑号码。
+com.android.credentialmanager	登录凭据选择器	登录网站或应用时，显示可用的密码、通行密钥等选项。
+com.android.cts.ctsshim	兼容性测试占位包	供 Android 兼容性测试检查系统应用的安装与更新行为。
+com.android.cts.priv.ctsshim	兼容性测试占位包	供 Android 兼容性测试检查系统应用的安装与更新行为。
+com.android.DeviceAsWebcam	USB 摄像头	在受支持的模式下，让电脑把手机摄像头当作网络摄像头使用。
+com.android.devicelockcontroller	设备锁管理	为支持设备锁的机型执行设备使用限制和锁定策略。
+com.android.documentsui	系统文件选择器	应用请求打开、保存文件或授权文件夹时显示选择窗口。
+com.android.dynsystem	动态系统更新	为开发测试临时加载另一套 Android 系统镜像。
+com.android.egg	Android 彩蛋	在系统版本信息中触发隐藏的趣味动画或小游戏。
+com.android.emergency	急救信息	管理锁屏急救页面可显示的紧急联系人和医疗信息。
+com.android.externalstorage	外部存储访问	让系统文件选择器访问共享存储、存储卡或外接存储设备。
+com.android.federatedcompute.services	联邦计算服务	支持在设备本地执行分布式学习和统计任务。
+com.android.filemanager	文件管理	浏览、复制、移动、重命名和整理手机中的文件。
+com.android.health.connect.backuprestore	健康数据备份	为 Android 健康数据共享功能备份和恢复记录。
+com.android.healthconnect.controller	健康数据共享	管理运动、睡眠等健康数据在应用之间的读写授权。
+com.android.hotspot2.osulogin	热点在线注册	帮助手机注册和连接支持 Passpoint 的公共 Wi-Fi。
+com.android.htmlviewer	网页文件查看器	在手机上打开并显示本地 HTML 文件。
+com.android.incallui	通话界面	显示来电、接听、挂断、免提和通话中拨号等按钮。
+com.android.inputdevices	外接输入设备	为实体键盘等输入设备提供按键和布局配置。
+com.android.intentresolver	分享与打开方式	显示可接收分享内容或打开当前文件的应用列表。
+com.android.internal.display.cutout.emulation.corner	屏幕缺口模拟	供开发者预览不同刘海、挖孔或曲面屏下的界面布局。
+com.android.internal.display.cutout.emulation.double	屏幕缺口模拟	供开发者预览不同刘海、挖孔或曲面屏下的界面布局。
+com.android.internal.display.cutout.emulation.hole	屏幕缺口模拟	供开发者预览不同刘海、挖孔或曲面屏下的界面布局。
+com.android.internal.display.cutout.emulation.tall	屏幕缺口模拟	供开发者预览不同刘海、挖孔或曲面屏下的界面布局。
+com.android.internal.display.cutout.emulation.waterfall	屏幕缺口模拟	供开发者预览不同刘海、挖孔或曲面屏下的界面布局。
+com.android.internal.systemui.navbar.gestural	手势导航配置	提供全面屏返回、回到桌面和切换任务的手势导航布局。
+com.android.internal.systemui.navbar.threebutton	三键导航配置	提供返回、主页、最近任务三个虚拟按键的布局。
+com.android.internal.systemui.navbar.transparent	透明导航栏配置	调整屏幕底部导航栏的透明显示效果。
+com.android.keychain	系统密钥链	管理应用使用的客户端证书和私钥，并处理使用授权。
+com.android.localtransport	本地备份传输	为 Android 备份框架提供本地保存和读取数据的通道。
+com.android.location.fused	融合定位	综合卫星、网络等定位来源，向应用提供位置结果。
+com.android.managedprovisioning	工作资料配置	帮助单位在手机上设置受管理的工作资料或设备。
+com.android.microdroid.empty_payload	Microdroid 占位程序	为 Android 轻量虚拟机提供空白启动载荷。
+com.android.mms	短信应用	查看、编辑和发送短信、彩信。
+com.android.mms.service	彩信传输服务	负责通过运营商网络发送和下载彩信内容。
+com.android.modulemetadata	系统模块信息	记录可独立更新的 Android 模块名称等信息。
+com.android.mtp	USB 媒体传输	让手机以主机身份浏览其他 MTP 设备中的媒体文件。
+com.android.ncm.overlay.common	网络配置适配	?可能用于调整网络连接模块的默认资源，具体目标待确认。
+com.android.networkstack	网络协议服务	处理获取 IP 地址、网络连通性检测等联网过程。
+com.android.networkstack.tethering	热点与网络共享	把手机的网络通过 Wi-Fi 热点、USB 或蓝牙分享给其他设备。
+com.android.nfc	NFC 服务	处理近距离感应、读卡和受支持的非接触式交易。
+com.android.notes	原子笔记	记录文字、图片和待办事项。
+com.android.ondevicepersonalization.services	设备端个性化	在手机本地处理应用需要的个性化计算任务。
+com.android.ons	运营商网络选择	配合运营商策略，在支持的移动网络订阅之间选择连接。
+com.android.packageinstaller	应用安装程序	打开 APK 时显示安装、更新或卸载的确认界面。
+com.android.pacprocessor	自动代理配置	解析 PAC 规则，为不同网址选择代理或直连。
+com.android.permissioncontroller	权限控制器	显示相机、麦克风、位置等权限请求，并管理授权记录。
+com.android.phone	电话服务	连接 Android 与蜂窝通信硬件，处理 SIM 卡、通话和移动网络状态。
+com.android.phone.overlay.common	电话服务配置	调整本机电话服务使用的默认参数。
+com.android.photopicker	照片选择器	让用户只分享选中的照片和视频给应用。
+com.android.printspooler	打印队列	暂存打印任务，显示任务进度并支持取消。
+com.android.providers.blockednumber	屏蔽号码存储	保存已被拦截的电话号码，供通话和短信功能查询。
+com.android.providers.calendar	日历存储	保存日历事件、提醒和账户同步数据。
+com.android.providers.contacts	联系人存储	保存联系人和关联的号码，供电话、通讯录等应用查询。
+com.android.providers.downloads	下载管理器	在后台下载文件，处理等待网络、进度和重试。
+com.android.providers.downloads.ui	下载列表	查看已下载文件和正在进行的下载任务。
+com.android.providers.media	媒体数据库	为应用查找照片、视频和音频提供统一的媒体索引。
+com.android.providers.media.module	媒体存储服务	扫描和整理媒体文件，并处理应用访问照片等内容的请求。
+com.android.providers.settings	系统设置存储	保存亮度、铃声、网络开关等系统配置值。
+com.android.providers.telephony	通信数据存储	保存短信、彩信以及部分移动网络接入点配置。
+com.android.providers.userdictionary	用户词典	保存用户添加的词语，供输入法提供候选词。
+com.android.proxyhandler	网络代理处理	协助系统处理通过代理服务器访问网络的请求。
+com.android.rkpdapp	远程密钥配置	为硬件密钥证明服务申请和更新所需的证书。
+com.android.role.notes.enabled	默认笔记配置	允许系统提供默认笔记应用的选择与调用入口。
+com.android.safetycenter.resources	安全中心资源	提供安全和隐私页面需要的配置、图标及说明文字。
+com.android.sdksandbox	SDK 沙盒	为兼容的第三方 SDK 提供与应用分开的运行环境。
+com.android.se	安全元件服务	让获准的应用访问 SIM 卡或内置安全芯片中的服务。
+com.android.se.overlay.target	安全元件配置	调整安全芯片服务在本机上的默认配置。
+com.android.server.deviceconfig.resources	设备配置资源	提供 Android 系统功能开关和设备配置所需的资源。
+com.android.server.telecom	通话调度	协调来电、拨号应用和通话音频设备之间的切换。
+com.android.server.telecom.overlay.common	通话调度配置	为本机调整通话管理服务的资源与默认选项。
+com.android.settings	系统设置	提供 Wi-Fi、蓝牙、屏幕、账户和权限等设置入口。
+com.android.settings.overlay.common	设置界面适配	为本机定制设置菜单和默认显示内容。
+com.android.sharedstoragebackup	共享文件备份	供系统备份框架处理共享存储中的文件。
+com.android.shell	Android 命令行	电脑通过 ADB 调试时，用它执行查看设备信息等命令。
+com.android.simappdialog	SIM 卡对话框	显示 SIM 卡相关的选择和确认提示。
+com.android.smspush	短信推送处理	?可能负责接收特定格式的运营商推送消息。
+com.android.soundpicker	铃声选择器	选择来电铃声、通知音和闹钟提示音。
+com.android.statementservice	应用链接验证	检查网站与应用的关联关系，决定链接能否直接在应用中打开。
+com.android.stk	SIM 卡工具箱	打开运营商写入 SIM 卡的业务菜单。
+com.android.storagemanager	存储管理	查看存储空间占用并提供清理入口。
+com.android.systemui	系统界面	显示状态栏、通知栏、快捷设置和导航栏等常用界面。
+com.android.systemui.accessibility.accessibilitymenu	无障碍菜单	提供音量、锁屏、截图等操作的大按钮快捷菜单。
+com.android.systemui.overlay.common	系统界面适配	为本机调整状态栏、通知等系统界面的资源。
+com.android.systemui.plugin.globalactions.wallet	电源菜单钱包插件	在支持的系统版本中为电源菜单提供钱包卡片入口。
+com.android.theme.font.notoserifsource	字体资源	提供 Noto Serif 与 Source Sans Pro 字体组合。
+com.android.traceur	系统跟踪	记录应用和系统运行时序，帮助分析卡顿和性能问题。
+com.android.uwb.resources	超宽带资源	为 UWB 近距离测距功能提供系统配置。
+com.android.uwb.resources.overlay.common	超宽带配置适配	调整这款手机的 UWB 功能资源，不能据此判断硬件是否支持。
+com.android.vending	Google Play 商店	搜索、下载和更新 Google Play 上的应用与游戏。
+com.android.vendors.bridge.softsim	虚拟 SIM 桥接	?可能负责虚拟 SIM 功能与手机通信服务之间的数据交互。
+com.android.VideoPlayer	视频	播放和浏览手机中的视频文件。
+com.android.virtualization.terminal	Linux 终端	在支持的设备上启动 Linux 虚拟环境并使用命令行。
+com.android.virtualmachine.res	虚拟机资源	提供 Android 虚拟机运行时需要的系统资源。
+com.android.vivo.tws.vivotws	vivo 无线耳机	管理兼容蓝牙耳机的连接、按键及音效设置。
+com.android.vpndialogs	VPN 确认界面	在应用请求建立 VPN 连接时显示系统授权提示。
+com.android.wallpaperbackup	壁纸备份	在系统备份和恢复过程中保存、还原壁纸。
+com.android.wallpapercropper	壁纸裁剪	设置桌面或锁屏壁纸时调整图片范围和比例。
+com.android.wifi.dialog	Wi-Fi 对话框	显示无线网络连接、选择和确认提示。
+com.android.wifi.dialogex	Wi-Fi 对话框	显示无线网络连接、选择和确认提示。
+com.android.wifi.resources	Wi-Fi 资源	提供无线网络功能使用的默认参数及提示文字。
+com.android.wifi.resources.overlay.common	Wi-Fi 配置适配	根据设备和芯片平台调整无线网络功能的资源。
+com.android.wifi.resources.overlay.kalama	Wi-Fi 配置适配	根据设备和芯片平台调整无线网络功能的资源。
+com.android.wifi.resources.overlay.target	Wi-Fi 配置适配	根据设备和芯片平台调整无线网络功能的资源。
+com.baidu.input_vivo	百度输入法	手机定制版键盘，提供拼音、手写等文字输入方式。
+com.baidu.map.location	百度网络定位	通过 Wi-Fi 和移动基站等网络信息辅助定位。
+com.bbk.account	vivo 账号	登录和管理 vivo 账号，供云服务等应用使用。
+com.bbk.appstore	vivo 应用商店	查找、安装和更新应用。
+com.bbk.calendar	日历	查看日期、安排日程并设置提醒。
+com.bbk.cloud	vivo 云服务	在手机和云端之间备份、同步支持的数据。
+com.bbk.facewake	智能保持亮屏	在检测到用户仍在看屏幕时延迟熄屏。
+com.bbk.iqoo.logsystem	用户体验改进计划	管理与系统使用体验、问题反馈和统计相关的功能。
+com.bbk.launcher2	系统桌面	显示主屏幕、应用图标、文件夹和桌面小组件。
+com.bbk.photoframewidget	相框组件	在桌面上展示选定的照片。
+com.bbk.scene.databaseprovider	场景数据服务	?可能为场景桌面保存和提供布局等配置数据。
+com.bbk.scene.launcher.theme	场景桌面主题	?可能用于加载场景桌面的主题和界面资源。
+com.bbk.SuperPowerSave	超级省电	限制可用应用和后台活动以延长低电量下的使用时间。
+com.bbk.theme	i 主题	更换系统主题、壁纸、图标和字体。
+com.bbk.theme.resources	壁纸资源	提供 vivo 主题功能使用的内置壁纸素材。
+com.bbk.updater	系统升级	检查、下载并引导安装手机系统更新。
+com.fido.client	FIDO 认证	为兼容应用提供基于设备凭据的身份验证。
+com.gms.android.ncm.overlay.common	网络配置适配	?可能为 Google 服务环境调整网络连接相关配置。
+com.google.android.accessibility.switchaccess	无障碍开关控制	让用户用外接按键等方式选择和操作屏幕项目。
+com.google.android.configupdater	Google 配置更新	更新部分系统服务所需的配置文件。
+com.google.android.ext.shared	Android 共享库	提供多个系统模块可以共同调用的基础代码。
+com.google.android.gms	Google Play 服务	为其他应用提供 Google 登录、定位、消息推送等基础服务。
+com.google.android.gsf	Google 服务框架	协助设备注册以及 Google 系统服务之间的通信。
+com.google.android.marvin.talkback	TalkBack 屏幕朗读	朗读屏幕文字和控件，帮助视障用户用手势操作手机。
+com.google.android.onetimeinitializer	Google 初次设置	在首次配置 Google 服务时完成初始化工作。
+com.google.android.overlay.gmsconfig.common	Google 服务配置	调整 Google 系统服务在本机上的默认资源。
+com.google.android.printservice.recommendation	打印服务推荐	发现附近的打印机时推荐合适的打印服务。
+com.google.android.projection.gearhead	Android Auto	把导航、媒体和通话等手机功能接入兼容的车载屏幕。
+com.google.android.syncadapters.calendar	Google 日历同步	在手机日历和 Google 账号之间同步日程。
+com.google.android.uwb.resources.overlay.common	UWB 资源适配	为超宽带测距模块提供 Google 相关资源配置。
+com.google.android.webview	Android WebView	让应用在自己的页面中显示网页，例如登录页和帮助文档。
+com.google.android.wifi.resources.overlay.common	Wi-Fi 资源适配	调整 Google 相关的无线网络配置资源。
+com.google.ar.core	Google ARCore	为增强现实应用提供运动跟踪、平面识别等功能。
+com.iqoo.powersaving	电池管理	查看应用耗电情况，设置省电模式和后台耗电策略。
+com.iqoo.secure	i 管家	提供空间清理、应用管理和安全检查等功能。
+com.mobile.cos.iroaming	漫游连接服务	为境外上网和漫游流量套餐提供连接支持。
+com.mobile.iroaming	流量商店	查看和购买支持地区的上网流量套餐。
+com.mobiletools.systemhelper	系统辅助工具	?系统标为 SystemHelper，具体协助哪些功能尚未确认。
+com.ndt.sidekey	屏幕压感	识别按压屏幕的力度，支持游戏中的压感操作。
+com.novatek.novavis	联咏设备服务	?厂商未给出明确用途，可能与显示或触控硬件有关。
+com.os.callservice	通话辅助服务	为系统电话应用提供通话相关的后台功能。
+com.qti.dpmserviceapp	高通数据端口管理	?可能协调通信处理器与系统之间的数据通道。
+com.qti.ltebc	LTE 广播服务	管理通过 4G 蜂窝网络传输的广播内容。
+com.qti.pasrservice	高通 PASR 服务	?可能与内存低功耗管理有关，具体实现未确认。
+com.qti.qcc	高通 QCC	?高通平台预装服务，暂无足够信息确认具体职责。
+com.qti.qualcomm.datastatusnotification	移动数据状态通知	向系统报告蜂窝数据连接状态的变化。
+com.qti.service.colorservice	显示色彩服务	为高通显示平台提供色彩设置支持。
+com.qualcomm.atfwd	高通 AT 指令转发	在调制解调器与系统服务之间转发特定通信指令。
+com.qualcomm.atfwd2	高通 AT 指令转发	在调制解调器与系统服务之间转发特定通信指令。
+com.qualcomm.location	紧急定位服务	在受支持的紧急通信场景中协助提供位置信息。
+com.qualcomm.qcrilmsgtunnel	高通通信消息通道	在手机系统与蜂窝通信模块之间传递控制消息。
+com.qualcomm.qti.cne	高通网络连接引擎	协助系统评估和选择 Wi-Fi 或移动数据连接。
+com.qualcomm.qti.devicestatisticsservice	设备统计服务	?用于设备状态统计，具体统计项目未确认。
+com.qualcomm.qti.dynamicddsservice	默认数据卡管理	为双卡设备切换移动数据使用的 SIM 卡提供支持。
+com.qualcomm.qti.gpudrivers.kalama.api33	Adreno 图形驱动	让游戏和图形应用调用高通 GPU 绘制画面。
+com.qualcomm.qti.modemmbnmode	基带配置测试	用于检查和测试运营商网络的基带配置文件。
+com.qualcomm.qti.poweroffalarm	关机闹钟	让支持此功能的手机在关机后按闹钟时间唤醒。
+com.qualcomm.qti.qcolor	高通屏幕色彩	为屏幕色彩模式和显示效果调节提供支持。
+com.qualcomm.qti.qms.service.connectionsecurity	高通连接安全服务	?可能为高通平台服务提供连接安全检查。
+com.qualcomm.qti.qms.service.trustzoneaccess	高通安全环境接口	?负责与芯片隔离的安全执行环境交互，调用范围未确认。
+com.qualcomm.qti.remoteSimlockAuth	SIM 锁认证	处理运营商 SIM 卡网络锁相关的授权验证。
+com.qualcomm.qti.ridemodeaudio	骑行模式音频	?可能配合骑行模式处理音频或录音列表。
+com.qualcomm.qti.server.qtiwifi	高通 Wi-Fi 服务	为系统无线网络提供高通芯片专用功能。
+com.qualcomm.qti.server.wigig.tethering.rro	WiGig 共享配置	为高速无线网络共享功能调整设备资源。
+com.qualcomm.qti.simcontacts	SIM 卡联系人	读取和管理保存在 SIM 卡里的电话号码。
+com.qualcomm.qti.telephonyservice	高通电话扩展	补充高通平台的 SIM 卡和蜂窝通信接口。
+com.qualcomm.qti.uceShimService	通信能力查询	协助查询联系人是否支持特定的运营商通信功能。
+com.qualcomm.qti.uim	高通 SIM 卡接口	在系统与 SIM 卡之间传递身份和卡片状态信息。
+com.qualcomm.qti.uimGbaApp	SIM 网络认证	为支持 GBA 的运营商业务提供基于 SIM 卡的认证。
+com.qualcomm.qti.workloadclassifier	负载分类服务	?可能根据运行任务的特点为芯片性能调度提供信息。
+com.qualcomm.qti.xrcb	高通 XR 组件	?属于高通 XR 相关服务，具体分工未确认。
+com.qualcomm.qti.xrvd.service	高通 XR 组件	?属于高通 XR 相关服务，具体分工未确认。
+com.qualcomm.qti.xrwifi	XR 无线服务	为扩展现实设备或应用提供 Wi-Fi 连接支持。
+com.qualcomm.timeservice	高通时间服务	协调手机系统与通信芯片之间的时间信息。
+com.qualcomm.uimremoteclient	远程 SIM 客户端	支持通过远程连接访问另一端提供的 SIM 卡服务。
+com.qualcomm.uimremoteserver	远程 SIM 服务端	为兼容的远程 SIM 连接提供服务端接口。
+com.qualcomm.wfd.service	无线显示服务	将手机画面通过 Wi-Fi 投送到兼容的显示设备。
+com.ringclip	铃声剪辑	从音频中截取一段制作来电或通知铃声。
+com.rongcard.eid	电子身份服务	为支持的应用提供电子身份凭证相关服务。
+com.tencent.soter.soterserver	腾讯 SOTER	为兼容应用提供指纹等本地身份认证的接口。
+com.touchscreen.vtstouchscreencheck	触控检测	用于测试触摸屏是否能正常响应触摸操作。
+com.vivo.abe	智慧引擎	?系统将其标为智慧引擎，具体优化项目随版本变化。
+com.vivo.accessibility	无障碍服务	提供辅助操作、显示和交互相关设置。
+com.vivo.accessibilityenhance	无障碍增强	在 Android 基础无障碍功能上增加厂商提供的辅助功能。
+com.vivo.agent	智能对话服务	为语音助手等功能提供对话处理能力。
+com.vivo.ai.copilot	蓝心小 V	vivo 的智能助手，可用于问答和调用手机功能。
+com.vivo.ai.copilot.shortcut.component	快捷指令组件	帮助智能助手调用预设的快捷操作。
+com.vivo.ai.gptagent	智能体服务	在后台为智能助手执行多步骤任务提供支持。
+com.vivo.ai.ime.nex	vivo 输入法 Pro	提供键盘输入、候选词和文字编辑功能。
+com.vivo.aiengine	vivo 智慧服务	为系统的智能功能提供后台处理，具体调用场景因版本而异。
+com.vivo.aiservice	vivo 智慧服务	为系统的智能功能提供后台处理，具体调用场景因版本而异。
+com.vivo.alldocuments	万能查看器	预览多种文档，无需为每种文件单独打开应用。
+com.vivo.alphacamera	AlphaCamera	?与相机相关的厂商组件，具体拍摄场景未确认。
+com.vivo.android.connectivity.common.resources.overlay	网络连接适配	为 Android 网络连接模块提供 vivo 机型的配置资源。
+com.vivo.android.connectivity.mainline.common.resources.overlay	网络连接适配	为 Android 网络连接模块提供 vivo 机型的配置资源。
+com.vivo.android.connectivity.mainline.manufacturer.resources.overlay	网络连接适配	为 Android 网络连接模块提供 vivo 机型的配置资源。
+com.vivo.android.connectivity.manufacturer.resources.overlay	网络连接适配	为 Android 网络连接模块提供 vivo 机型的配置资源。
+com.vivo.android.wifi.common.resources.overlay	Wi-Fi 配置适配	根据厂商、芯片平台或系统模块调整无线网络默认配置。
+com.vivo.android.wifi.mainline.common.resources.overlay	Wi-Fi 配置适配	根据厂商、芯片平台或系统模块调整无线网络默认配置。
+com.vivo.android.wifi.mainline.manufacturer.resources.overlay	Wi-Fi 配置适配	根据厂商、芯片平台或系统模块调整无线网络默认配置。
+com.vivo.android.wifi.mainline.platform.resources.overlay	Wi-Fi 配置适配	根据厂商、芯片平台或系统模块调整无线网络默认配置。
+com.vivo.android.wifi.manufacturer.resources.overlay	Wi-Fi 配置适配	根据厂商、芯片平台或系统模块调整无线网络默认配置。
+com.vivo.android.wifi.platform.resources.overlay	Wi-Fi 配置适配	根据厂商、芯片平台或系统模块调整无线网络默认配置。
+com.vivo.appfilter	防拉起服务	管理应用之间的自动唤起，减少无关的后台启动。
+com.vivo.appsuggestion	应用建议	根据使用场景提供常用应用的快捷入口。
+com.vivo.are	精彩推荐	为系统中的推荐内容提供展示或数据支持。
+com.vivo.assistant	小 V 建议	根据使用场景显示提醒、建议和快捷功能。
+com.vivo.audiofx	音效设置	调节耳机和扬声器的声音效果。
+com.vivo.backuprestore	备份与恢复	保存手机数据和设置，并在需要时恢复。
+com.vivo.base.player	系统音频播放器	打开音频文件时提供基础播放和进度控制。
+com.vivo.browser	vivo 浏览器	打开网站、搜索内容和管理网页标签。
+com.vivo.car.networking	智能车载	连接车机并在车内使用导航、通话和媒体功能。
+com.vivo.card	超级卡包	集中展示卡片与常用凭证的快捷入口。
+com.vivo.cardstore	卡片中心	浏览和添加桌面或智慧桌面的服务卡片。
+com.vivo.carlauncher	车载桌面	为连接汽车后的操作提供简化的应用入口。
+com.vivo.cipherchain	密码保险箱	保存登录凭据，并在支持的应用中自动填充。
+com.vivo.connbase	多设备互联	为手机、平板和电脑之间的连接与协作提供基础服务。
+com.vivo.connbase.connectcenter	连接中心	查看、连接和管理附近的兼容设备。
+com.vivo.connbase.deviceaccessory	配件连接服务	?可能为 vivo 配件和设备互联提供接入支持。
+com.vivo.connbase.sysui	互联控制中心	提供在系统界面中控制关联设备的入口。
+com.vivo.cota	COTA 配置更新	?可能负责按地区或运营商更新定制配置。
+com.vivo.countdownwidget	计时器组件	在桌面查看和控制倒计时。
+com.vivo.credentialmanager	凭据管理	协助选择和管理应用登录所使用的账号凭据。
+com.vivo.daemonService	vivo 后台服务	?为多个 vivo 功能提供后台支持，具体服务范围未确认。
+com.vivo.defaultPlayer	视频播放器	在文件管理、相册等应用中打开并播放视频。
+com.vivo.deformer	原景视窗	提供桌面与壁纸的个性化视觉效果。
+com.vivo.desktopstickers	桌面贴纸	在桌面添加装饰贴纸并调整布局。
+com.vivo.devicepower	设备电量	显示手机或已连接配件的电量信息。
+com.vivo.devicereg	设备管理	?与设备注册和管理相关，具体注册内容未确认。
+com.vivo.doubleinstance	应用分身	为同一个应用建立独立副本，方便登录不同账号。
+com.vivo.doubletimezoneclock	时钟天气组件	在桌面显示时间、时区和天气。
+com.vivo.dr	vivo 位置引擎	为定位和移动轨迹判断提供辅助信息。
+com.vivo.dream.clock	时钟屏保	在屏保模式下显示简约时钟。
+com.vivo.dream.music	音乐屏保	在屏保模式下显示音乐相关内容。
+com.vivo.dream.weather	天气屏保	在屏保模式下显示天气信息。
+com.vivo.e2ee	安全基础服务	?与端到端加密相关，具体保护哪些业务尚未确认。
+com.vivo.effectengine	效果引擎	为系统界面提供视觉特效的渲染支持。
+com.vivo.epm	vivo EPM	?厂商内部服务，暂无足够信息确认其具体职责。
+com.vivo.faceui	人脸识别界面	显示人脸识别时的提示和动画。
+com.vivo.faceunlock	面部设置	录入和管理用于解锁的人脸信息。
+com.vivo.familycare.local	健康使用设备	管理屏幕使用时间、应用限额和使用提醒。
+com.vivo.favorite	小 V 记忆	保存和整理用户希望智能助手记住的内容。
+com.vivo.fileobserver	新增文件	跟踪新保存的文件，帮助用户快速找到下载或接收的内容。
+com.vivo.findphone	查找手机	为定位和寻找遗失的 vivo 设备提供支持。
+com.vivo.fingerprint	指纹设置	录入、删除和管理用于身份验证的指纹。
+com.vivo.fingerprintui	指纹界面	显示指纹识别区域、动画和验证提示。
+com.vivo.fingerprintvit	指纹检测	?可能用于检测指纹硬件的工作状态。
+com.vivo.floatingball	悬浮球	在屏幕边缘显示可移动的快捷操作按钮。
+com.vivo.frameworkui	系统交互界面	提供 vivo 系统框架使用的通用界面和提示。
+com.vivo.fuelsummary	电源信息	汇总电池和供电状态，供系统查看。
+com.vivo.gallery	相册	浏览、分类和编辑本地照片与视频。
+com.vivo.game	游戏中心	发现、下载和管理游戏。
+com.vivo.gamecube	游戏魔盒	在游戏中提供性能模式、消息免打扰等快捷设置。
+com.vivo.gamelib	游戏支持库	为多个游戏增强功能提供共享代码和资源。
+com.vivo.gamespace	游戏空间	集中启动游戏并管理游戏相关功能。
+com.vivo.gametrain	听音辨位训练场	通过模拟游戏声音训练判断方向的能力。
+com.vivo.gamewatch	游戏监测	?可能用于感知游戏运行状态，具体监测范围未确认。
+com.vivo.globalanimation	全局动效	控制系统界面和应用切换时的动画效果。
+com.vivo.globaldragdrop	拖放直达	把文字、图片等内容拖到其他应用中继续处理。
+com.vivo.globalsearch	全局搜索	在一处搜索手机里的应用、联系人、设置等内容。
+com.vivo.healthservice	健康服务	为运动健康应用和设备提供健康数据支持。
+com.vivo.healthwidget	健康组件	在桌面显示运动和健康信息。
+com.vivo.hiboard	智慧桌面	在桌面侧页集中展示日程、快捷操作和服务卡片。
+com.vivo.hover	语音突显按钮	在支持的场景下提供突出人声的悬浮开关。
+com.vivo.hybrid	快应用框架	让符合快应用标准的服务无需完整安装即可运行。
+com.vivo.iotserver	智能设备服务	支持连接和控制兼容的智能家居设备。
+com.vivo.launchercopilot	蓝心小 V 组件	从桌面卡片快速调用智能助手。
+com.vivo.livewallpaper.behavior	动态壁纸	提供可在桌面或锁屏使用的动态背景。
+com.vivo.livewallpaper.behaviorcity	动态壁纸	提供可在桌面或锁屏使用的动态背景。
+com.vivo.livewallpaper.behavioriqoo	动态壁纸	提供可在桌面或锁屏使用的动态背景。
+com.vivo.livewallpaper.behaviormountain	动态壁纸	提供可在桌面或锁屏使用的动态背景。
+com.vivo.livewallpaper.behaviorskylight	动态壁纸	提供可在桌面或锁屏使用的动态背景。
+com.vivo.livewallpaper.box	动态壁纸盒子	管理和切换设备上的动态壁纸。
+com.vivo.livewallpaper.boxconfig	动态壁纸配置	为动态壁纸功能提供配置参数。
+com.vivo.livewallpaper.boxres	动态壁纸资源	保存动态壁纸使用的图片和其他素材。
+com.vivo.magazine	阅图锁屏	在锁屏上轮换展示图片和相关内容。
+com.vivo.minscreen	小屏模式	缩小屏幕操作区域，方便单手触及。
+com.vivo.moodcube	变形器	调整桌面风格、图标外观和视觉效果。
+com.vivo.motionrecognition	智能体感	根据抬起、翻转等动作触发手机快捷操作。
+com.vivo.multinlp	vivo 网络定位	整合网络定位服务，辅助判断手机位置。
+com.vivo.musicmixcard	音乐卡片	?可能用于在卡片上汇集不同音乐应用的播放信息。
+com.vivo.musicwidgetmix	原子随身听	从桌面控制不同音乐应用的播放和切歌。
+com.vivo.networkimprove	网络优化	?可能帮助改善网络连接体验，具体策略未确认。
+com.vivo.networkstate	网络状态	提供当前网络连接和状态变化信息。
+com.vivo.nfcbaseapp	NFC 基础应用	为手机刷卡、读卡等近距离通信场景提供基础支持。
+com.vivo.nightpearl	熄屏显示	屏幕关闭后仍显示时钟、通知图标等信息。
+com.vivo.nps	iQOO 体验评价	展示产品体验问卷和反馈入口。
+com.vivo.nps.overlay	体验评价配置	调整体验评价功能使用的界面资源。
+com.vivo.numbermark	陌电识别	来电时显示未知号码的归属或已有标记。
+com.vivo.pay	安全支付服务	为支持的支付应用提供系统级支付环境保护。
+com.vivo.pcsuite	vivo 办公套件	在手机和电脑之间传输文件并协同办公。
+com.vivo.pem	电量守护	管理后台应用活动，减少待机耗电。
+com.vivo.permissionmanager	权限管理	查看和调整各应用访问相机、定位等功能的权限。
+com.vivo.pie	功耗体验优化	协调性能和耗电，优化日常使用时的电量消耗。
+com.vivo.privacylauncher	隐私桌面	为隐私空间提供独立桌面和应用入口。
+com.vivo.puresearch	桌面搜索	从桌面查找应用和手机中的内容。
+com.vivo.pushservice	vivo 推送引擎	在后台接收应用服务器通过 vivo 渠道发来的通知。
+com.vivo.quickfunction	快捷功能	提供系统常用操作的快捷入口。
+com.vivo.quickpay	快捷支付	快速打开已配置的付款码或支付功能。
+com.vivo.recents	最近任务	显示最近使用的应用卡片，支持切换和关闭任务。
+com.vivo.remoteassistant	远程协助	经用户确认后，支持通过网络协助操作另一台设备。
+com.vivo.safecenter	安全中心	管理系统安全检查与相关防护设置。
+com.vivo.screenagent	小 V 帮记	协助记录和整理屏幕上的内容。
+com.vivo.screenreader	小 V 帮读	协助朗读或理解屏幕上的文字内容。
+com.vivo.sdkplugin	vivo 安全插件	为接入 vivo 服务的应用提供安全相关接口。
+com.vivo.secime.service	安全键盘	在输入密码等场景中提供专用键盘。
+com.vivo.seservice	数字车钥匙	在兼容车型上用手机管理和使用车钥匙。
+com.vivo.setupwizard	开机引导	首次开机或恢复出厂后，引导设置网络、账号和基础选项。
+com.vivo.share	vivo 互传	在附近设备之间传送照片、文件等内容。
+com.vivo.simpleiconthemeres	简易图标资源	为简易桌面提供配套图标和主题素材。
+com.vivo.simplelauncher	简易桌面	用更大的文字和图标简化主屏幕操作。
+com.vivo.singularity	vivo 网页内核	让支持的应用在内部打开网页和在线内容。
+com.vivo.smartanswer	小 V 电话助手	为来电处理和电话助理功能提供支持。
+com.vivo.SmartKey	快捷启动	通过按键或手势快速打开指定应用或功能。
+com.vivo.smartLife	智慧生活服务	为生活服务和智能设备联动提供系统支持。
+com.vivo.smartmultiwindow	多任务	管理分屏、小窗和应用之间的切换。
+com.vivo.smartservice	智慧服务引擎	为场景建议和系统智能功能提供后台处理。
+com.vivo.smartshot	超级截屏	提供区域截图、长截图和录屏等功能。
+com.vivo.smartunlock	智能解锁	管理受支持场景中的智能解锁选项。
+com.vivo.sos	紧急呼叫	提供 SOS 紧急求助和联系紧急联系人的入口。
+com.vivo.space	vivo 官网	查看产品信息、售后支持和官方服务。
+com.vivo.sps	超级进程服务	?可能负责集中运行部分系统服务，具体范围未确认。
+com.vivo.suggestion	小 V 建议组件	在桌面等界面展示场景建议和提醒。
+com.vivo.systemuiplugin	系统界面插件	为通知栏、控制中心等系统界面提供扩展功能。
+com.vivo.telephonyapp	移动网络	管理 SIM 卡、移动数据和蜂窝网络设置。
+com.vivo.third.numbermark	陌生来电识别	为电话应用提供陌生号码信息和识别结果。
+com.vivo.timerwidget	闹钟组件	从桌面查看和管理闹钟。
+com.vivo.translator	翻译机	提供文字、语音等内容的翻译入口。
+com.vivo.translator.base	翻译服务	为系统和其他应用提供基础翻译能力。
+com.vivo.upnpserver	无线投屏	发现电视等兼容设备并向其投送媒体内容。
+com.vivo.upslide	系统导航	处理返回、回桌面和切换应用等系统导航操作。
+com.vivo.vdfs	跨设备文件服务	在已连接的设备之间访问和使用文件。
+com.vivo.vhomeguide	VHome 引导	?可能提供桌面或设备功能引导，具体场景未确认。
+com.vivo.vibrator4d	4D 振感	在支持的游戏或媒体场景中提供振动反馈。
+com.vivo.video.floating	视频通话美颜	为兼容的视频通话应用提供美颜调节入口。
+com.vivo.videoeditor	视频编辑	裁剪、拼接视频并添加字幕或效果。
+com.vivo.visionaid.builtin	视觉辅助	提供帮助用户看清屏幕内容的辅助功能。
+com.vivo.vivo3rdalgoservice	图像算法服务	为相机或图像处理应用提供计算支持。
+com.vivo.vivoconsole	vivo 控制台	?厂商提供的控制面板，具体管理对象未确认。
+com.vivo.vivokaraoke	移动 KTV	为手机唱歌、耳返或伴奏等场景提供音频支持。
+com.vivo.vmdri	连接中心	提供设备互联功能，具体连接协议随系统版本变化。
+com.vivo.vms	vivo 移动服务	为接入 vivo 平台的应用提供共享服务。
+com.vivo.voicerecognition	声音识别	识别特定环境声音并为辅助提醒功能提供结果。
+com.vivo.voicewakeup	语音唤醒	检测唤醒词，以便免手动打开语音助手。
+com.vivo.vtouch	扫描	识别二维码、文字或图像中的信息。
+com.vivo.walkietalkie	对讲机	提供即时语音对讲的操作入口。
+com.vivo.wallet	vivo 钱包	管理交通卡、门禁卡和其他受支持的数字卡片。
+com.vivo.weather	天气	查看当前天气、未来预报和天气预警。
+com.vivo.weather.provider	天气存储	保存城市和天气数据，供天气应用及桌面组件读取。
+com.vivo.widget.calendar	日历组件	从桌面查看日期和近期日程。
+com.vivo.widget.cleanspeed	清理加速组件	从桌面启动手机管家的清理操作。
+com.vivo.widget.gallery	相册精选	在桌面卡片中展示相册精选照片。
+com.vivo.widget.healthcare	健康关怀组件	通过桌面卡片显示健康关怀信息。
+com.vivo.widget.timemanager	屏幕使用时间组件	展示每天使用手机和各应用的时长。
+com.vivo.widgetweather	天气组件	在桌面显示温度、天气和预报。
+com.vivo.xspace	原子隐私系统	为隐私应用和文件提供独立的使用空间。
+com.vivotouchscreen.synadeltadiff	触摸屏测试	?可能用于检测触控传感器的信号变化。
+com.vos.as.vit	售后服务	提供手机售后检测和服务相关功能。
+com.vos.user.vit	工程菜单	提供设备硬件和系统状态的测试界面。
+com.wapi.wapicertmanage	WAPI 证书管理	管理连接采用 WAPI 认证的无线网络所需的证书。
+com.yozo.vivo.office	vivo 文档	打开、查看或编辑支持的办公文档。
+org.codeaurora.ims	IMS 通话服务	为 VoLTE 高清通话和受支持的 Wi-Fi 通话提供运营商通信接口。
+org.ifaa.aidl.manager	IFAA 认证接口	为兼容应用提供本地生物识别身份验证接口。
+vendor.qti.data.ntnsatapp	非地面网络服务	?可能与卫星通信网络支持有关，存在此包不代表设备支持卫星通信。
+vendor.qti.data.txpwradmin	无线发射功率管理	?可能协助通信芯片管理无线信号发射功率。
+vendor.qti.hardware.cacert.server	高通证书服务	?包名指向证书相关功能，具体用途未确认。
+vendor.qti.imsdatachannel	IMS 数据通道	为支持的运营商通话业务提供附加数据传输通道。
+vendor.qti.imsrcs	RCS 消息服务	为支持的运营商提供增强短信和多媒体消息功能。
+vendor.qti.iwlan	运营商无线网络接入	支持通过 Wi-Fi 接入运营商网络，例如 Wi-Fi 通话。
+vivo.app.adaptiveui.plugin	自适应界面插件	帮助界面根据屏幕尺寸和显示环境调整布局。
+com.miui.home	小米系统桌面	管理主屏幕图标、文件夹、桌面小组件和最近任务。
+com.miui.securitycenter	手机管家	提供空间清理、应用管理和安全检查等功能。
+com.miui.powerkeeper	电量与性能	管理应用后台活动、耗电和系统性能策略。
+com.miui.permissioncontroller	权限管理	管理应用访问相机、位置、通讯录等功能的授权。
+com.lbe.security.miui	小米权限管理	处理应用权限、自启动和后台行为管理。
+com.miui.packageinstaller	小米应用安装程序	在打开 APK 时检查安装包并提示用户确认安装。
+com.miui.gallery	小米相册	浏览、整理和编辑手机中的照片与视频。
+com.miui.notes	小米笔记	保存笔记、清单和待办事项。
+com.miui.screenrecorder	屏幕录制	录制手机屏幕画面和选定的音频。
+com.miui.screenshot	截屏	提供屏幕截图、长截图和编辑分享入口。
+com.miui.weather2	天气	提供天气预报、温度及预警信息。
+com.miui.calculator	小米计算器	提供算术计算和单位换算。
+com.miui.cloudservice	小米云服务	在手机与云端之间同步支持的数据。
+com.miui.cloudbackup	小米云备份	将支持的系统设置和应用数据备份到云端。
+com.xiaomi.account	小米账号	管理小米账号登录和其他小米服务的身份验证。
+com.xiaomi.finddevice	查找设备	帮助定位和寻找丢失的小米设备。
+com.xiaomi.xmsf	小米服务框架	为小米账号、消息推送等提供后台支持。
+com.xiaomi.market	小米应用商店	搜索、下载和更新应用。
+com.xiaomi.mipicks	GetApps	提供小米应用商店的下载和更新服务。
+com.android.updater	系统更新	检查、下载和引导安装系统更新。
+com.android.thememanager	主题管理	管理壁纸、主题、字体和图标样式。
+com.miui.miservice	服务与反馈	提交系统问题、故障反馈或服务请求。
+com.miui.msa.global	系统广告服务	为部分小米系统应用中的广告内容提供服务。
+com.miui.systemAdSolution	系统广告服务	为部分系统应用中的广告内容提供支持。
+com.miui.personalassistant	智能助理	在桌面侧页展示快捷功能、日程和服务卡片。
+com.miui.voiceassist	小爱同学	通过语音交互执行查询、提醒和手机操作。
+com.miui.miwallpaper	小米壁纸	管理和显示系统壁纸。
+com.miui.backup	本地备份	在本地备份和恢复受支持的应用数据与设置。
+com.miui.cleanmaster	空间清理	查找缓存、临时文件及可清理的存储内容。
+com.miui.contentextension	传送门	长按屏幕内容时提供文字提取和相关操作。
+com.miui.mishare.connectivity	小米互传	在附近兼容设备之间传输文件。
+com.miui.player	小米音乐	播放音乐和管理歌曲列表。
+com.android.soundrecorder	录音机	录制、保存和播放音频。
+com.android.deskclock	时钟	设置闹钟、倒计时和世界时钟。
+com.android.calendar	日历	管理日程、日期与提醒。
+com.android.launcher3	系统桌面	显示主屏幕图标、应用列表和桌面组件。
+com.android.dialer	电话	拨打电话、查找联系人并查看通话记录。
+com.android.chrome	Chrome 浏览器	浏览网页、管理书签和下载文件。
+com.android.webview	系统网页内核	让应用直接显示网页和在线内容。
+com.google.android.permissioncontroller	权限控制器	显示和管理应用对相机、麦克风和位置等权限的请求。
+com.google.android.packageinstaller	应用安装程序	显示应用安装和更新的确认界面。
+com.google.android.providers.media.module	媒体存储服务	整理照片、视频和音频并管理媒体访问。
+com.google.android.contacts	Google 通讯录	添加、查找和管理联系人。
+com.google.android.syncadapters.contacts	联系人同步	将手机通讯录和 Google 账号中的联系人同步。
+com.google.android.dialer	Google 电话	拨号、管理通话记录以及显示来电信息。
+com.google.android.apps.messaging	Google 信息	收发短信、彩信和受支持的 RCS 消息。
+com.google.android.apps.photos	Google 相册	浏览、整理和备份照片与视频。
+com.google.android.googlequicksearchbox	Google 搜索	提供 Google 搜索、语音查询和内容推荐。
+com.google.android.gm	Gmail	接收、整理和发送电子邮件。
+com.google.android.apps.maps	Google 地图	查询地点、规划路线和导航。
+com.google.android.tts	Google 语音服务	为其他应用提供文字朗读和语音识别。
+com.google.android.inputmethod.latin	Gboard	提供屏幕键盘和多语言输入。
+com.google.android.youtube	YouTube	浏览和播放在线视频。

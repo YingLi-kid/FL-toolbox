@@ -1,0 +1,24 @@
+FL 工具箱 0.4.1   /   Windows x64
+完整来源索引见同目录 SOURCES.tsv。程序仅调用下列独立组件，没有移植其源代码。
+ 
+Genymobile/scrcpy 5.1
+https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-win64-v5.1.zip
+SHA-256  c605b06a5875f54dcceecc499dcee0eca0e3102ecfacf738660c12dbcbdc78d4
+依据 GitHub Release 资产摘要核对。保留客户端与服务端、运行库及 Apache 2.0 许可，使用独立的图标目录。未打包其附带的 adb、副本脚本和启动器。
+构建依赖说明 https://github.com/Genymobile/scrcpy/tree/v5.1/app/deps
+
+Google Android SDK Platform-Tools 37.0.3
+https://dl.google.com/android/repository/platform-tools_r37.0.3-win.zip
+Google 仓库元数据 https://dl.google.com/android/repository/repository2-3.xml
+SDK 仓库 SHA-1  7fea85bc18d0480bc81d3603952d666f49496e5a
+本机计算 SHA-256  89D108360A3BF2924D3BEA837239EDACCC22FD6FF5BEFD3787C4348A9FE4F09D
+仅使用 adb、fastboot、ADB DLL、版本信息及 NOTICE。保留 Google 发布版的文件名。SDK 条款请见 https://developer.android.com/studio/terms
+
+Microsoft .NET 8.0.34 / WPF 8.0.34
+Microsoft.NETCore.App.Runtime.win-x64、Microsoft.WindowsDesktop.App.Runtime.win-x64。
+NuGet 官方源 https://api.nuget.org/v3/index.json 。对应许可和第三方声明见 licenses 目录。
+
+此为本机自用构建。若另行发布，请先核对 SDK 分发条款及各依赖的许可、署名和对应源码义务。
+sha256.txt 仅记录 resources 下随附组件与资料的文件摘要，不是数字签名。
+
+PhoneApps.java 为 FL 编写的应用信息读取工具。临时通过 ADB 调用手机系统接口，未打包第三方应用图标。图标与名称归各应用权利人所有。

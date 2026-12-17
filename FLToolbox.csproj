@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+<OutputType>WinExe</OutputType><TargetFramework>net8.0-windows</TargetFramework><UseWPF>true</UseWPF>
+<AssemblyName>FLToolbox</AssemblyName><ImplicitUsings>enable</ImplicitUsings><ApplicationIcon>fl.ico</ApplicationIcon>
+<Version>0.4.1</Version>
+<RuntimeIdentifier>win-x64</RuntimeIdentifier><SelfContained>true</SelfContained>
+<RuntimeFrameworkVersion>8.0.34</RuntimeFrameworkVersion>
+<DefaultItemExcludes>$(DefaultItemExcludes);v02/**;app/**;upstream/**;release/**</DefaultItemExcludes>
+</PropertyGroup>
+<ItemGroup><Content Include="resources/SystemApps.tsv;resources/phone/apps.jar;resources/licenses/*;resources/*.txt;resources/*.tsv;resources/brand/*;resources/android/adb.exe;resources/android/AdbWin*.dll;resources/android/fastboot.exe;resources/android/NOTICE.txt;resources/android/source.properties;resources/cast/scrcpy.exe;resources/cast/scrcpy-server;resources/cast/LICENSE.txt;resources/cast/SDL*.dll;resources/cast/av*.dll;resources/cast/libusb*.dll;resources/cast/swresample*.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest"/></ItemGroup>
+<ItemGroup><EmbeddedResource Include="Agreement.txt" LogicalName="FL.Agreement.txt"/></ItemGroup>
+</Project>
+
